@@ -160,22 +160,8 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "الحوادث الشخصية للسائق والركاب", price: "120 ريال" },
       ],
       url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_a1759622e7be601880355eb9eca6cb72&multiple_payment_link_token=LRR2eFNNL3h4OWxWODJFc2xOTjVBTklYZz09X2JvU2M0dkFsYVNFMVJGUXNvNEgxcHc9PQ&multiple_payment_link_attempt=LRR2QXROR2dmcDh5L3JSMkZGV3J0NDA4Zz09X20xN3RSWDdScGlzalFYMURkVDRKQWc9PQ",
-   
+   },
     
-    {
-      company: "الدرع العربي للتأمين",
-      logo: "/index_files/ArabianShield.svg",
-      price: "544.7",
-      rating: 4,
-      features: [
-        { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
-        { text: "تغطية الحوادث الشخصية للسائق فقط", price: "60 ريال" },
-        { text: "المساعدة على الطريق", price: "25 ريال" },
-        { text: "تغطية الحوادث الشخصية للركاب فقط", price: "150 ريال" },
-      ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_275daec8f157105c929f36f518bca0cd&multiple_payment_link_token=LRR2NjhqUHRkVkxsUkZ4MlhNbnlIRHBvZz09X2VmN040TXhNSHNMSUNPY2luaHZVOHc9PQ&multiple_payment_link_attempt=LRR2RHBDVnVWaHJGU3hwSjZxTVdQT25TQT09X1drVlRublkzK2dXcEFpd09GcXJFdXc9PQ",
-    },
-  
     {
       company: "GiG",
       logo: "/index_files/AXA.svg",
