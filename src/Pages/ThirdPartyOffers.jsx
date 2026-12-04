@@ -44,7 +44,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق والركاب", price: "120 ريال" },
         { text: "المساعدة على الطريق", price: "35 ريال" },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_c4989714708127fcb2c0bd4485f30fd5&multiple_payment_link_token=LRR2RFI5S3ovUm1WdlZLMEw5MllzWk1DZz09X3FIZVN0TThzcWs1cjAwR3dpcWdoVVE9PQ&multiple_payment_link_attempt=LRR2Rm5lM1RGR0ZGZ0RZNjdNY2lSQXNZUT09X3RaaHFwSHFlYzI1NjlWQmJqSnovS0E9PQ",
+      url: "https://paymob.link/d0BqY",
     },
     {
       company: "إتحاد الخليج للتأمين التعاوني ",
@@ -57,7 +57,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_40f1f28dfdd4316a2570614b46ea4a7b&multiple_payment_link_token=LRR2QVd5Y1lFb0FhbHM2c2M1bnpPeFdyZz09XzVrc3VMOEVxV25vMnNTMXZGYzY1aGc9PQ&multiple_payment_link_attempt=LRR2NFY3akdtMHFaMDhyM1lQT2ErYlo1Zz09X1RCYjhuWDVxUFlLTzBiQnRrZTBsd2c9PQ",
+      url: "https://paymob.link/csoLL",
     },
     {
       company: "ليفا للتأمين",
@@ -70,7 +70,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_8d6db7c24a79dcf643b4fa5f5b690d6e&multiple_payment_link_token=LRR2S2RPMEpNMGMySTBFa050anA4YWVHdz09X004QTQ2NzkzdDNDeGdOcDVMcVZ5K1E9PQ&multiple_payment_link_attempt=LRR2R0QrRFRnK284MWJxQmEyMWNHTVN1UT09X3dDUzBUWU5WSFp2aFB2SU94bUlhdWc9PQ",
+      url: "https://paymob.link/wfWyu",
     },
     {
       company: "العربية للتأمين",
@@ -82,7 +82,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "50 ريال" },
         { text: "تغطية الحوادث الشخصية للركاب فقط", price: "100 ريال" },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_461a2d43a43115032711f7e15a2569e0&multiple_payment_link_token=LRR2VXQ4d1ljMHpaM2h4UnRZNU9uV2ZEUT09X3NhZDF6VHlxN0NzZFRvbGovczFNOHc9PQ&multiple_payment_link_attempt=LRR2VVFlcXdma3B1V3MwcXd1TUcveTRyZz09X2pmZjhVNHZLUG9vZE9nRjlwY1F6ZFE9PQ",
+      url: "https://paymob.link/N5qoR",
     },
     {
       company: "تكافل الراجحي",
