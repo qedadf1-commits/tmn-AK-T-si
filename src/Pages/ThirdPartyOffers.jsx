@@ -31,7 +31,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_030d9f34c6874b4c8b1695530a8412f3&multiple_payment_link_token=LRR2THlWVlU0T3FBUVRIaFNtNjE1b2QxUT09X0d2QS9xTFBlUWlLaWtualpDTEtaaGc9PQ&multiple_payment_link_attempt=LRR2Y0Zvd2lteG81bTFNd3FsUDN5L0VFZz09X3ViWmVlTCt2Ynk5MmNRdHdQL2pHb0E9PQ",
+      url: "https://paymob.link/fPV4v",
     },
     {
       company: "الخليجية العامة",
