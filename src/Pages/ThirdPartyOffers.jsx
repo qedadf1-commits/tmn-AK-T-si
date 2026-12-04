@@ -23,7 +23,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
     {
       company: "الصقر للتأمين",
       logo: "/index_files/Sagr.svg",
-      price: "277.41",
+      price: "470.3",
       rating: 4,
       features: [
         {
@@ -31,12 +31,12 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495857.html",
+      url: "https://paymob.link/fPV4v",
     },
     {
       company: "الخليجية العامة",
       logo: "/index_files/GGI.svg",
-      price: "450.74",
+      price: "1,030",
       rating: 3,
       features: [
         { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
@@ -44,7 +44,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق والركاب", price: "120 ريال" },
         { text: "المساعدة على الطريق", price: "35 ريال" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495863.html",
+      url: "https://paymob.link/d0BqY",
     },
     {
       company: "إتحاد الخليج للتأمين التعاوني ",
@@ -57,12 +57,12 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495865.html",
+      url: "https://paymob.link/csoLL",
     },
     {
       company: "ليفا للتأمين",
       logo: "/index_files/Alalamiya.svg",
-      price: "521.30",
+      price: "830.5 ",
       rating: 4,
       features: [
         {
@@ -70,7 +70,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495866.html",
+      url: "https://paymob.link/wfWyu",
     },
     {
       company: "العربية للتأمين",
@@ -82,12 +82,12 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "50 ريال" },
         { text: "تغطية الحوادث الشخصية للركاب فقط", price: "100 ريال" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495868.html",
+      url: "https://paymob.link/N5qoR",
     },
     {
       company: "تكافل الراجحي",
       logo: "/index_files/AlRajhi.svg",
-      price: "468.70",
+      price: "750.6",
       rating: 4,
       features: [
         { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
@@ -96,13 +96,13 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطیة ضد كسر الزجاج والحرائق والسرقة", price: "150 ريال" },
         { text: "تغطية الكوارث الطبيعية", price: "100 ريال" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495870.html",
+      url: "https://paymob.link/sO6P1",
     },
   
     {
       company: "المتحدة للتأمين التعاوني",
       logo: "/index_files/UCA.svg",
-      price: "510.52",
+      price: "1,305",
       rating: 5,
       features: [
         { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
@@ -110,12 +110,12 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "40 ريال" },
         { text: "المساعدة على الطريق البلاتينية", price: "150 ريال" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495876.html",
+      url: "https://paymob.link/0xX9V",
     },
     {
       company: "ولاء",
       logo: "/index_files/Walaa.svg",
-      price: "573.93",
+      price: "680.9",
       rating: 4,
       features: [
         {
@@ -123,12 +123,12 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495878.html",
+      url: "https://paymob.link/QRUjv",
     },
     {
       company: "ميدغلف",
       logo: "/index_files/MedGulf.svg",
-      price: "498.08",
+      price: " 710.5",
       rating: 3,
       features: [
         {
@@ -136,60 +136,46 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495879.html",
+      url: "https://paymob.link/QRmHU",
     },
     {
       company: "الاتحاد",
       logo: "/index_files/TUIC.svg",
-      price: "433.11",
+      price: "1,190",
       rating: 4,
       features: [
         { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "50 ريال" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495881.html",
+      url: "https://paymob.link/BBScf",
     },
     {
       company: "التعاونية",
       logo: "/index_files/Tawuniya.svg",
-      price: "510.75",
+      price: "800.1",
       rating: 5,
       features: [
         { text: "تغطية شاملة حتى 10,000 ريال سعودى", price: "مشمول" },
         { text: "الحوادث الشخصية للسائق فقط", price: "60 ريال" },
         { text: "الحوادث الشخصية للسائق والركاب", price: "120 ريال" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495882.html",
-    },
-    {
-      company: "التعاونية",
-      logo: "/index_files/Tawuniya.svg",
-      price: "610.75",
-      rating: 4,
-      features: [
-        { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
-        { text: "الحوادث الشخصية للسائق فقط", price: "60 ريال" },
-        { text: "المساعدة على الطريق + درايف مجانا", price: "99 ريال" },
-        { text: "الحوادث الشخصية للسائق والركاب", price: "360 ريال" },
-      ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495883.html",
-    },
+      url: "https://paymob.link/X2MwA",
     {
       company: "أمانة",
       logo: "/index_files/Amana.svg",
-      price: "650.73",
+      price: "610.75",
       rating: 3,
       features: [
         { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
         { text: "الوفاة والإصابة الجسدية والمصاريف الطبية", price: "50 ريال" },
         { text: "تغطية الحوادث الشخصية للركاب فقط", price: "150 ريال" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495885.html",
+      url: "https://paymob.link/LK4X6",
     },
     {
       company: "الدرع العربي للتأمين",
       logo: "/index_files/ArabianShield.svg",
-      price: "552.50",
+      price: "544.7",
       rating: 4,
       features: [
         { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
@@ -197,62 +183,13 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "المساعدة على الطريق", price: "25 ريال" },
         { text: "تغطية الحوادث الشخصية للركاب فقط", price: "150 ريال" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495888.html",
+      url: "https://paymob.link/ezsWB",
     },
-    {
-      company: "بروج للتأمين التعاوني",
-      logo: "/index_files/Buruj.svg",
-      price: "512.93",
-      rating: 4,
-      features: [
-        { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
-        { text: "تغطية الحوادث الشخصية للسائق فقط", price: "70 ريال" },
-        { text: "تغطية الحوادث الشخصية للركاب فقط", price: "150 ريال" },
-      ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495890.html",
-    },
-    {
-      company: "سلامة للتأمين التعاوني",
-      logo: "/index_files/Salama.svg",
-      price: "430.28",
-      rating: 5,
-      features: [
-        {
-          text: "المسؤولية المدنية تجاه الغير بحد أقصى 10,000,000 ريال",
-          price: "مشمول",
-        },
-      ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495892.html",
-    },
-    {
-      company: "اليانز السعودي الفرنسي",
-      logo: "/index_files/Allianz.svg",
-      price: "628.22",
-      rating: 3,
-      features: [
-        {
-          text: "المسؤولية المدنية تجاه الغير بحد أقصى 10,000,000 ريال",
-          price: "مشمول",
-        },
-      ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495894.html",
-    },
-    {
-      company: "اسيج التأمين",
-      logo: "/index_files/ACIG.svg",
-      price: "509.80",
-      rating: 4,
-      features: [
-        { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
-        { text: "تغطية الحوادث الشخصية للسائق فقط", price: "60 ريال" },
-        { text: "تغطية الحوادث الشخصية للسائق والركاب", price: "150 ريال" },
-      ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495896.html",
-    },
+  
     {
       company: "GiG",
       logo: "/index_files/AXA.svg",
-      price: "447.47",
+      price: "900",
       rating: 5,
       features: [
         { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
@@ -260,7 +197,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "50 ريال" },
         { text: "تغطية الحوادث الشخصية للركاب فقط", price: "280 ريال" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495900.html",
+      url: "https://paymob.link/QhQyH",
     },
   ];
 
