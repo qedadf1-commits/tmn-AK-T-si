@@ -23,7 +23,7 @@ const SpecialOffers = ({ loading }) => {
     {
       company: "أمان الاتحاد",
       logo: "/index_files/TUIC.svg",
-      price: "2379.50",
+      price: "2,214",
       rating: 4,
       features: [
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "مشمول" },
@@ -38,12 +38,12 @@ const SpecialOffers = ({ loading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495901.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_2c65121c3cb3666575417dabc9bbff67&multiple_payment_link_token=LRR2MklzajE2QThwdFZxOHhIZ2o2ang3UT09X2JUTWJnS2V6NEF5a0l5SHBaYXNxRVE9PQ&multiple_payment_link_attempt=LRR2bWZrNi9KYjNzTW5OZ2ROVEFUcFdGZz09X3lXTnhBWC9ySkZUb3lnaW1LQzh1Ync9PQ",
     },
     {
       company: "أسيج",
       logo: "/index_files/ACIG.svg",
-      price: "1030.70",
+      price: "1,190",
       rating: 5,
       features: [
         { text: "المسؤولية المدنية تجاه الغير (10 مليون)", price: "مشمول" },
@@ -52,7 +52,7 @@ const SpecialOffers = ({ loading }) => {
         { text: "تغطية الحوادث الشخصية للسائق والركاب", price: "مشمول" },
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495906.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_ad067b70d751c7b1859bfc027bb70ff5&multiple_payment_link_token=LRR2Slo4bVFpNXFTaldqSmN6OUIrTTVKQT09X3prbXRteUVTc3FVRGhZUmdiMmRKanc9PQ&multiple_payment_link_attempt=LRR2RTFGaW12cnhldStlRkNNaStnK21tZz09X3JpMzQvYjBXNU1KYnBIY20rMW1zSnc9PQ",
     },
   ];
 
