@@ -160,7 +160,8 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "الحوادث الشخصية للسائق والركاب", price: "120 ريال" },
       ],
       url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_a1759622e7be601880355eb9eca6cb72&multiple_payment_link_token=LRR2eFNNL3h4OWxWODJFc2xOTjVBTklYZz09X2JvU2M0dkFsYVNFMVJGUXNvNEgxcHc9PQ&multiple_payment_link_attempt=LRR2QXROR2dmcDh5L3JSMkZGV3J0NDA4Zz09X20xN3RSWDdScGlzalFYMURkVDRKQWc9PQ",
-    {
+   
+      {
       company: "أمانة",
       logo: "/index_files/Amana.svg",
       price: "610.75",
@@ -172,6 +173,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
       ],
       url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_b5d53825f214ada705bbb67f5b181b76&multiple_payment_link_token=LRR2WDRMWnZMNHlZbU5JWkZYUFVtZDREQT09XzZaaDE2NzNaOWZZL0tUUEFqbmZ4elE9PQ&multiple_payment_link_attempt=LRR2S0JrMVNvZ1RaZnNzNHNGWHFMY3JwZz09X3pDMHVDMzlwSnVnbkJzaXNSc285dFE9PQ",
     },
+    
     {
       company: "الدرع العربي للتأمين",
       logo: "/index_files/ArabianShield.svg",
