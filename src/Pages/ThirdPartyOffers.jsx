@@ -31,7 +31,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://paymob.link/fPV4v",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_030d9f34c6874b4c8b1695530a8412f3&multiple_payment_link_token=LRR2THlWVlU0T3FBUVRIaFNtNjE1b2QxUT09X0d2QS9xTFBlUWlLaWtualpDTEtaaGc9PQ&multiple_payment_link_attempt=LRR2Y0Zvd2lteG81bTFNd3FsUDN5L0VFZz09X3ViWmVlTCt2Ynk5MmNRdHdQL2pHb0E9PQ",
     },
     {
       company: "الخليجية العامة",
@@ -44,7 +44,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق والركاب", price: "120 ريال" },
         { text: "المساعدة على الطريق", price: "35 ريال" },
       ],
-      url: "https://paymob.link/d0BqY",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_c4989714708127fcb2c0bd4485f30fd5&multiple_payment_link_token=LRR2RFI5S3ovUm1WdlZLMEw5MllzWk1DZz09X3FIZVN0TThzcWs1cjAwR3dpcWdoVVE9PQ&multiple_payment_link_attempt=LRR2Rm5lM1RGR0ZGZ0RZNjdNY2lSQXNZUT09X3RaaHFwSHFlYzI1NjlWQmJqSnovS0E9PQ",
     },
     {
       company: "إتحاد الخليج للتأمين التعاوني ",
@@ -57,7 +57,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://paymob.link/csoLL",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_40f1f28dfdd4316a2570614b46ea4a7b&multiple_payment_link_token=LRR2QVd5Y1lFb0FhbHM2c2M1bnpPeFdyZz09XzVrc3VMOEVxV25vMnNTMXZGYzY1aGc9PQ&multiple_payment_link_attempt=LRR2NFY3akdtMHFaMDhyM1lQT2ErYlo1Zz09X1RCYjhuWDVxUFlLTzBiQnRrZTBsd2c9PQ",
     },
     {
       company: "ليفا للتأمين",
@@ -70,7 +70,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://paymob.link/wfWyu",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_8d6db7c24a79dcf643b4fa5f5b690d6e&multiple_payment_link_token=LRR2S2RPMEpNMGMySTBFa050anA4YWVHdz09X004QTQ2NzkzdDNDeGdOcDVMcVZ5K1E9PQ&multiple_payment_link_attempt=LRR2R0QrRFRnK284MWJxQmEyMWNHTVN1UT09X3dDUzBUWU5WSFp2aFB2SU94bUlhdWc9PQ",
     },
     {
       company: "العربية للتأمين",
@@ -82,7 +82,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "50 ريال" },
         { text: "تغطية الحوادث الشخصية للركاب فقط", price: "100 ريال" },
       ],
-      url: "https://paymob.link/N5qoR",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_461a2d43a43115032711f7e15a2569e0&multiple_payment_link_token=LRR2VXQ4d1ljMHpaM2h4UnRZNU9uV2ZEUT09X3NhZDF6VHlxN0NzZFRvbGovczFNOHc9PQ&multiple_payment_link_attempt=LRR2VVFlcXdma3B1V3MwcXd1TUcveTRyZz09X2pmZjhVNHZLUG9vZE9nRjlwY1F6ZFE9PQ",
     },
     {
       company: "تكافل الراجحي",
@@ -96,7 +96,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطیة ضد كسر الزجاج والحرائق والسرقة", price: "150 ريال" },
         { text: "تغطية الكوارث الطبيعية", price: "100 ريال" },
       ],
-      url: "https://paymob.link/sO6P1",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_734b7413ff0622fd5750ce41368eab7a&multiple_payment_link_token=LRR2VXNlWmwzMEZvUzVBTGJmUkQ2UVduQT09X2dFT3FXWE1MVUN5OEJ2YmMvTWFsSHc9PQ&multiple_payment_link_attempt=LRR2SzdNRWloUk82ZzRiMnZMQzZCMUJCUT09XzdWVWMvVXVVSS9Da0t5SFRqc05Zc1E9PQ",
     },
   
     {
@@ -110,7 +110,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "40 ريال" },
         { text: "المساعدة على الطريق البلاتينية", price: "150 ريال" },
       ],
-      url: "https://paymob.link/0xX9V",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_69b1fda631c5358f8a7db3c9894b80cf&multiple_payment_link_token=LRR2dVBFdHJ6YjJFcS9ZSUFEcEdqQzFkQT09X3JkUm51TVl1UmViNWtrN1RyYjY2OEE9PQ&multiple_payment_link_attempt=LRR2NDhuR2ZHVGZmVlJiQTF1cDE5WWVzZz09X0IzVzJBQ21KUGdEQXRsNXJ6WXNPWnc9PQ",
     },
     {
       company: "ولاء",
@@ -123,7 +123,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://paymob.link/QRUjv",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_3dd575076b67c99ebec71b26796168cf&multiple_payment_link_token=LRR2VHlUc0xhUXd4Qm1OV1ZONitZc3pBZz09X1BaSHltVHRqbDk3VTZDTm04TmphR0E9PQ&multiple_payment_link_attempt=LRR2Zk5zWkNjWk9xUDdRak12bTRGVlhsQT09X0FvUlNNZmhpaHBGYkVPTU1pQldFUnc9PQ",
     },
     {
       company: "ميدغلف",
@@ -136,7 +136,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://paymob.link/QRmHU",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_a12c441b9d68fb717035a9eed8f1c432&multiple_payment_link_token=LRR2TkJCTHMwUHpTZnJtcWZjSDhVcUE3QT09X3RLTmRxRUd5ODRQalFCSkFqS1pmSlE9PQ&multiple_payment_link_attempt=LRR2TWFDK21HcXhsMDk2NGtJS2wyK1VRUT09X0hKQUN1ajdhYTFYaWdXcFFCdHBmdEE9PQ",
     },
     {
       company: "الاتحاد",
@@ -147,7 +147,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "50 ريال" },
       ],
-      url: "https://paymob.link/BBScf",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_3247af09e4a7abcafd678178c267fdd7&multiple_payment_link_token=LRR2Slo4bVFpNXFTaldqSmN6OUIrTTVKQT09X3prbXRteUVTc3FVRGhZUmdiMmRKanc9PQ&multiple_payment_link_attempt=LRR2bkd1a3RMdTQxY2c4L05sRWFUM1V4Zz09X2U5bzFVaTV2SkxVRUJ3bEVkb3l4enc9PQ",
     },
     {
       company: "التعاونية",
@@ -159,7 +159,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "الحوادث الشخصية للسائق فقط", price: "60 ريال" },
         { text: "الحوادث الشخصية للسائق والركاب", price: "120 ريال" },
       ],
-      url: "https://paymob.link/X2MwA",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_a1759622e7be601880355eb9eca6cb72&multiple_payment_link_token=LRR2eFNNL3h4OWxWODJFc2xOTjVBTklYZz09X2JvU2M0dkFsYVNFMVJGUXNvNEgxcHc9PQ&multiple_payment_link_attempt=LRR2QXROR2dmcDh5L3JSMkZGV3J0NDA4Zz09X20xN3RSWDdScGlzalFYMURkVDRKQWc9PQ",
     {
       company: "أمانة",
       logo: "/index_files/Amana.svg",
@@ -170,7 +170,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "الوفاة والإصابة الجسدية والمصاريف الطبية", price: "50 ريال" },
         { text: "تغطية الحوادث الشخصية للركاب فقط", price: "150 ريال" },
       ],
-      url: "https://paymob.link/LK4X6",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_b5d53825f214ada705bbb67f5b181b76&multiple_payment_link_token=LRR2WDRMWnZMNHlZbU5JWkZYUFVtZDREQT09XzZaaDE2NzNaOWZZL0tUUEFqbmZ4elE9PQ&multiple_payment_link_attempt=LRR2S0JrMVNvZ1RaZnNzNHNGWHFMY3JwZz09X3pDMHVDMzlwSnVnbkJzaXNSc285dFE9PQ",
     },
     {
       company: "الدرع العربي للتأمين",
@@ -183,7 +183,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "المساعدة على الطريق", price: "25 ريال" },
         { text: "تغطية الحوادث الشخصية للركاب فقط", price: "150 ريال" },
       ],
-      url: "https://paymob.link/ezsWB",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_275daec8f157105c929f36f518bca0cd&multiple_payment_link_token=LRR2NjhqUHRkVkxsUkZ4MlhNbnlIRHBvZz09X2VmN040TXhNSHNMSUNPY2luaHZVOHc9PQ&multiple_payment_link_attempt=LRR2RHBDVnVWaHJGU3hwSjZxTVdQT25TQT09X1drVlRublkzK2dXcEFpd09GcXJFdXc9PQ",
     },
   
     {
@@ -197,7 +197,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "50 ريال" },
         { text: "تغطية الحوادث الشخصية للركاب فقط", price: "280 ريال" },
       ],
-      url: "https://paymob.link/QhQyH",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_06ea7223c5fb6edfeb2ea9c2e19fe0b0&multiple_payment_link_token=LRR2cDkrRnc1cnBNWlFaamdqU2ZDZlZvdz09X3V0c1FicEF2cXo2eDlIZkthWDZCYkE9PQ&multiple_payment_link_attempt=LRR2dGRJY0NkcG5weEJRdnREdlNLOW1JUT09X2p2Qms0UlUxdjRVcG5rWk1IVFFsSXc9PQ",
     },
   ];
 
