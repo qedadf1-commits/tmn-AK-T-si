@@ -23,7 +23,7 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
     {
       company: "تكافل الراجحي",
       logo: "/index_files/AlRajhi.svg",
-      price: "1263.10",
+      price: "1640",
       rating: 4,
       features: [
         { text: "مسؤلية الطرف الثالث", price: "مشمول" },
@@ -32,12 +32,12 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
         { text: "تغطیة ضد كسر الزجاج والحرائق والسرقة", price: "مشمول" },
         { text: "تغطية الخسارة الكلية أو الجزئية للمركبة", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495915.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_bd564c1a8d54864358be85a1e9826d06&multiple_payment_link_token=LRR2MW5oQ0xZZ0RGNmpjN0Z4R2pWZ3lpQT09X3I1U2VmSEhRcDlsdUpqQ3UxaUVmbFE9PQ&multiple_payment_link_attempt=LRR2SnU3UHBZdlRhR3Z3M2Jpc0JLem9Idz09X2JTSlZURGZ5ZDluVTFLK21NZGV2YXc9PQ",
     },
     {
       company: "العربية للتأمين",
       logo: "/index_files/AICC.svg",
-      price: "2781.7",
+      price: "2,510 ",
       rating: 5,
       features: [
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "مشمول" },
@@ -45,12 +45,12 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
         { text: "تغطية دول مجلس التعاون الخليجي", price: "مشمول" },
         { text: "سيارة بديلة", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495919.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_aeb5e458b4374fee7c2890752f7298a8&multiple_payment_link_token=LRR2QUZxMjl2TVY0b25idFE2WDdkbGVvZz09X1RYRFJIVnlzamNLKzBMeVFaWmFTOGc9PQ&multiple_payment_link_attempt=LRR2Z3UzMGwzS2F2aEdUQU9Rd2ZpOVl1QT09X01BZ3pDRU9oU0daQ3FlQWw2Zk8zdHc9PQ",
     },
     {
       company: "الخليجية العامة",
       logo: "/index_files/GGI.svg",
-      price: "1118.4",
+      price: "1180",
       rating: 5,
       features: [
         { text: "الاخطار الطبيعية", price: "مشمول" },
@@ -59,12 +59,12 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
         { text: "مسؤولية الطرف الثالث عن الاضرار الجسدية", price: "مشمول" },
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495923.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_4aad184cd0535617614cdd618bf19d8e&multiple_payment_link_token=LRR2M1EvT3pvalJIYVFBWGk1MkQ2ZTRCdz09X2w2ckpTdi9rODFNQ0EzSVl5Z1pGRWc9PQ&multiple_payment_link_attempt=LRR2VCsyRXVjM0d5Z2wxUXFkdjk2cXpVZz09X3lnL1N4bjB5cDVFNTdtNXF5WjllUnc9PQ",
     },
     {
       company: "ميدغلف",
       logo: "/index_files/MedGulf.svg",
-      price: "2019.6",
+      price: "2,050",
       rating: 4,
       features: [
         { text: "الاخطار الطبيعية", price: "مشمول" },
@@ -72,12 +72,12 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
         { text: "الزجاج الأمامي والحرائق والسرقة", price: "مشمول" },
         { text: "سيارة بديلة", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495928.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_4b709f30379f9dcafdffc0821ca74254&multiple_payment_link_token=LRR2L2ZCUDdqT3dKeklCaStrcE9LWXZ1UT09X0ExY3VqZkF4WHluVW9pQVZ2SjgyZVE9PQ&multiple_payment_link_attempt=LRR2alM3MCs0VXQ5UnFEWmNhSWU3WUV5UT09X3lvMEhobWprSW5OZm5vWGtFYVFKOUE9PQ",
     },
     {
       company: "ولاء",
       logo: "/index_files/Walaa.svg",
-      price: "1321.1",
+      price: "1,330",
       rating: 3,
       features: [
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "مشمول" },
@@ -85,12 +85,12 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
         { text: "سيارة بديلة", price: "مشمول" },
         { text: "تغطية الحوادث الشخصية للركاب فقط", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495930.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_c88561664b98bdeaf5cc586a319273df&multiple_payment_link_token=LRR2WVRXbWVsQzhBMUkrWUZ6WTRYOEpVZz09X3Vqb0thRENNS2x3M1BCeGZ1NUdDaWc9PQ&multiple_payment_link_attempt=LRR2UDJjNjd5ckdzWG5vVks2YzNqaHFzZz09XzBKNnl2c3dLOWFCQzcvbVpzWXlnZVE9PQ",
     },
     {
       company: "أمانة",
       logo: "/index_files/Amana.svg",
-      price: "1189.5",
+      price: "1730",
       rating: 4,
       features: [
         { text: "المساعدة على الطريق", price: "مشمول" },
@@ -99,12 +99,12 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
         { text: "إيجار المركبة البديلة (10 أيام)", price: "مشمول" },
         { text: "تغطية الخليج والأردن", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495931.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_c2890ab5ddd279e942502eb8627c323a&multiple_payment_link_token=LRR2TVBiTDJTYnRtRTVpNkZFYW5VcnE1QT09X05YUzJiN1YzRmQ1TzNyeEIvdVllQkE9PQ&multiple_payment_link_attempt=LRR2Qko2bzJsTTl4MngwTjRSY29RbDJTdz09X3doOStGK3RwNENDbk9SQ2pBVWZHTVE9PQ",
     },
     {
       company: "سلامة للتأمين التعاوني",
       logo: "/index_files/Salama.svg",
-      price: "3517.7",
+      price: "3,519",
       rating: 5,
       features: [
         { text: "سيارة بديلة", price: "مشمول" },
@@ -112,12 +112,12 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
         { text: "الوفاة والإصابة الجسدية والمصاريف الطبية", price: "مشمول" },
         { text: "تغطية خارج المملكة", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495932.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_262b80b93ed3ff38c6c1eb7f578aa63f&multiple_payment_link_token=LRR2SWNzbmhoQTB0VHljWWJyaWFyT083QT09X2F3aEIyMlVGeDV4cElCZEJobTZxdVE9PQ&multiple_payment_link_attempt=LRR2WXFrbklHajdIaGFpb3Q5SnZ6M2ZZdz09X3lJRDdGTzJicDJFdlIreDJYSTA1N2c9PQ",
     },
     {
       company: "الدرع العربي للتأمين",
       logo: "/index_files/ArabianShield.svg",
-      price: "1574.3",
+      price: "1,890",
       rating: 4,
       features: [
         { text: "المسؤولية المدنية تجاه الغير (10 مليون)", price: "مشمول" },
@@ -126,12 +126,12 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
         { text: "الزجاج الأمامي والحرائق والسرقة", price: "مشمول" },
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495934.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_596b9ed1a1818aa72128d56ed0c95114&multiple_payment_link_token=LRR2Q0tMdllRV2ZlTlBEdWRnVFFBekdEdz09Xy9BdGU1aVJKSXdiVlh2RlIyd3pEY1E9PQ&multiple_payment_link_attempt=LRR2eUZDMWxUUEhYdTJHdmN1MWVZOU43dz09X0Z1a21FaE9iTTJxV0JyVzRibWMwOEE9PQ",
     },
     {
       company: "بروج للتأمين التعاوني",
       logo: "/index_files/Buruj.svg",
-      price: "1422.1",
+      price: "1422",
       rating: 3,
       features: [
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "مشمول" },
@@ -140,12 +140,12 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
         { text: "استئجار سيارة (حد أقصى 5000 ريال)", price: "مشمول" },
         { text: "استئجار سيارة (حد أقصى 4000 ريال)", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495936.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_806f5de0f03ebc27eb1f9145eeffd935&multiple_payment_link_token=LRR2OTdXaUpRTnZGYXlnNlVnWFNxZnJvdz09X0Fxb0xEdzVrdi93NzdhTWI2MXpQN1E9PQ&multiple_payment_link_attempt=LRR2TVhDWU11b2dvZXlmMXIvYSt6MVF4dz09X2Q2MEgxbm5JRUJKUnJudHE3WWhUSnc9PQ",
     },
     {
       company: "GiG",
       logo: "/index_files/AXA.svg",
-      price: "1920.3",
+      price: "1920",
       rating: 5,
       features: [
         { text: "الإصابة الجسدية للغير", price: "مشمول" },
@@ -154,12 +154,12 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
         { text: "تغطية طبية طارئة (5000 ريال)", price: "مشمول" },
         { text: "الاخطار الطبيعية", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495938.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_44a9b1c8f6e286eb633216bf3170f348&multiple_payment_link_token=LRR2QURmeW4yZkFVcGhWd2pWYjFaL2sxQT09X0xVN3BaOVhkb3o2L3RvQlc4b2JEZVE9PQ&multiple_payment_link_attempt=LRR2MjBoNVBsYTlMTm52NDNxT2lsUTY1QT09X0E1RE1FeHR0Z0h3NStHMmVPWkhheGc9PQ",
     },
     {
       company: "الوطنية للتأمين",
       logo: "/index_files/Wataniya.svg",
-      price: "2214.8",
+      price: "2,214",
       rating: 5,
       features: [
         { text: "المسؤولية تجاه الغير (10 مليون ريال)", price: "مشمول" },
@@ -168,7 +168,7 @@ const ComprehensiveOffers = ({ loading, setLoading }) => {
         { text: "الكوارث الطبيعية", price: "مشمول" },
         { text: "مصاريف السحب", price: "مشمول" },
       ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495939.html",
+      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_04d0c3ca7a51a50f67458f53a41a7878&multiple_payment_link_token=LRR2MklzajE2QThwdFZxOHhIZ2o2ang3UT09X2JUTWJnS2V6NEF5a0l5SHBaYXNxRVE9PQ&multiple_payment_link_attempt=LRR2NXBITWZCaGJjU2dHNkxZSVNvcXFadz09X05sNWkzajcrZ2ljaWFBZU9hQXI3aWc9PQ",
     },
   ];
 
