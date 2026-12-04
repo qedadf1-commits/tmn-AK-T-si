@@ -98,19 +98,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
       ],
       url: "https://secure.telr.com/gateway/ql/BRC_4495870.html",
     },
-    {
-      company: "تكافل الراجحي",
-      logo: "/index_files/AlRajhi.svg",
-      price: "544.70",
-      rating: 3,
-      features: [
-        { text: "مسؤلية الطرف الثالث", price: "مشمول" },
-        { text: "إعفاء من نسبة استهلاك قطع الغيار", price: "مشمول" },
-        { text: "تكاليف حالات الطوارئ الطبية", price: "مشمول" },
-        { text: "سرعة رفع المطالبة", price: "ميزه" },
-      ],
-      url: "https://secure.telr.com/gateway/ql/BRC_4495875.html",
-    },
+  
     {
       company: "المتحدة للتأمين التعاوني",
       logo: "/index_files/UCA.svg",
