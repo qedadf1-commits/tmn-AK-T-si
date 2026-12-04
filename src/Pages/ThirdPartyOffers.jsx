@@ -96,7 +96,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطیة ضد كسر الزجاج والحرائق والسرقة", price: "150 ريال" },
         { text: "تغطية الكوارث الطبيعية", price: "100 ريال" },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_734b7413ff0622fd5750ce41368eab7a&multiple_payment_link_token=LRR2VXNlWmwzMEZvUzVBTGJmUkQ2UVduQT09X2dFT3FXWE1MVUN5OEJ2YmMvTWFsSHc9PQ&multiple_payment_link_attempt=LRR2SzdNRWloUk82ZzRiMnZMQzZCMUJCUT09XzdWVWMvVXVVSS9Da0t5SFRqc05Zc1E9PQ",
+      url: "https://paymob.link/sO6P1",
     },
   
     {
@@ -110,7 +110,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "40 ريال" },
         { text: "المساعدة على الطريق البلاتينية", price: "150 ريال" },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_69b1fda631c5358f8a7db3c9894b80cf&multiple_payment_link_token=LRR2dVBFdHJ6YjJFcS9ZSUFEcEdqQzFkQT09X3JkUm51TVl1UmViNWtrN1RyYjY2OEE9PQ&multiple_payment_link_attempt=LRR2NDhuR2ZHVGZmVlJiQTF1cDE5WWVzZz09X0IzVzJBQ21KUGdEQXRsNXJ6WXNPWnc9PQ",
+      url: "https://paymob.link/0xX9V",
     },
     {
       company: "ولاء",
@@ -123,7 +123,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_3dd575076b67c99ebec71b26796168cf&multiple_payment_link_token=LRR2VHlUc0xhUXd4Qm1OV1ZONitZc3pBZz09X1BaSHltVHRqbDk3VTZDTm04TmphR0E9PQ&multiple_payment_link_attempt=LRR2Zk5zWkNjWk9xUDdRak12bTRGVlhsQT09X0FvUlNNZmhpaHBGYkVPTU1pQldFUnc9PQ",
+      url: "https://paymob.link/QRUjv",
     },
     {
       company: "ميدغلف",
@@ -136,7 +136,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_a12c441b9d68fb717035a9eed8f1c432&multiple_payment_link_token=LRR2TkJCTHMwUHpTZnJtcWZjSDhVcUE3QT09X3RLTmRxRUd5ODRQalFCSkFqS1pmSlE9PQ&multiple_payment_link_attempt=LRR2TWFDK21HcXhsMDk2NGtJS2wyK1VRUT09X0hKQUN1ajdhYTFYaWdXcFFCdHBmdEE9PQ",
+      url: "https://paymob.link/QRmHU",
     },
     {
       company: "الاتحاد",
@@ -147,7 +147,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "50 ريال" },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_3247af09e4a7abcafd678178c267fdd7&multiple_payment_link_token=LRR2Slo4bVFpNXFTaldqSmN6OUIrTTVKQT09X3prbXRteUVTc3FVRGhZUmdiMmRKanc9PQ&multiple_payment_link_attempt=LRR2bkd1a3RMdTQxY2c4L05sRWFUM1V4Zz09X2U5bzFVaTV2SkxVRUJ3bEVkb3l4enc9PQ",
+      url: "https://paymob.link/BBScf",
     },
     {
       company: "التعاونية",
@@ -159,7 +159,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "الحوادث الشخصية للسائق فقط", price: "60 ريال" },
         { text: "الحوادث الشخصية للسائق والركاب", price: "120 ريال" },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_a1759622e7be601880355eb9eca6cb72&multiple_payment_link_token=LRR2eFNNL3h4OWxWODJFc2xOTjVBTklYZz09X2JvU2M0dkFsYVNFMVJGUXNvNEgxcHc9PQ&multiple_payment_link_attempt=LRR2QXROR2dmcDh5L3JSMkZGV3J0NDA4Zz09X20xN3RSWDdScGlzalFYMURkVDRKQWc9PQ",
+      url: "https://paymob.link/X2MwA",
    },
     
     {
@@ -173,7 +173,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق فقط", price: "50 ريال" },
         { text: "تغطية الحوادث الشخصية للركاب فقط", price: "280 ريال" },
       ],
-      url: "https://uae.checkout.paymob.com/?publicKey=are_pk_live_0GWERY4l4LLbIBI18sfjRSVaAhQnVIUJ&clientSecret=are_csk_live_06ea7223c5fb6edfeb2ea9c2e19fe0b0&multiple_payment_link_token=LRR2cDkrRnc1cnBNWlFaamdqU2ZDZlZvdz09X3V0c1FicEF2cXo2eDlIZkthWDZCYkE9PQ&multiple_payment_link_attempt=LRR2dGRJY0NkcG5weEJRdnREdlNLOW1JUT09X2p2Qms0UlUxdjRVcG5rWk1IVFFsSXc9PQ",
+      url: "https://paymob.link/QhQyH",
     },
   ];
 
