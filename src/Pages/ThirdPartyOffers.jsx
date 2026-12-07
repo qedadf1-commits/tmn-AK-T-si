@@ -36,7 +36,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
     {
       company: "الخليجية العامة",
       logo: "/index_files/GGI.svg",
-      price: "475.5",
+      price: "1,030",
       rating: 3,
       features: [
         { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
@@ -44,12 +44,12 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق والركاب", price: "120 ريال" },
         { text: "المساعدة على الطريق", price: "35 ريال" },
       ],
-      url: "https://paymob.link/8kr3B",
+      url: "https://paymob.link/d0BqY",
     },
     {
       company: "إتحاد الخليج للتأمين التعاوني ",
       logo: "/index_files/GulfUnion.svg",
-      price: "450.65",
+      price: "475.5",
       rating: 5,
       features: [
         {
@@ -57,7 +57,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://paymob.link/csoLL",
+      url: "https://paymob.link/8kr3B",
     },
     {
       company: "ليفا للتأمين",
