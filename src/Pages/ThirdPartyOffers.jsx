@@ -23,7 +23,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
     {
       company: "الصقر للتأمين",
       logo: "/index_files/Sagr.svg",
-      price: "470.3",
+      price: "490.5",
       rating: 4,
       features: [
         {
@@ -31,12 +31,12 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
           price: "مشمول",
         },
       ],
-      url: "https://paymob.link/fPV4v",
+      url: "https://paymob.link/k8U3p",
     },
     {
       company: "الخليجية العامة",
       logo: "/index_files/GGI.svg",
-      price: "1,030",
+      price: "475.5",
       rating: 3,
       features: [
         { text: "المسؤولية المدنية تجاه الغير", price: "مشمول" },
@@ -44,7 +44,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         { text: "تغطية الحوادث الشخصية للسائق والركاب", price: "120 ريال" },
         { text: "المساعدة على الطريق", price: "35 ريال" },
       ],
-      url: "https://paymob.link/d0BqY",
+      url: "https://paymob.link/8kr3B",
     },
     {
       company: "إتحاد الخليج للتأمين التعاوني ",
